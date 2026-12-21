@@ -2,7 +2,7 @@
 
 以下动画由 1920×1080、30fps 的原始 MP4 转成循环 GIF（约 10–12fps，约 720–760px 宽），用于在不加载视频播放器的 Markdown 页面中直接预览。完整 MP4 可在各行链接下载/播放。
 
-> 原始成片、生成代码与真实素材归档在维护者本地；公开 Wiki 只放合成/公开演示的压缩预览与 MP4。含真实照片的旅拍相册演示不发布到公开 Wiki。
+> 原始成片、生成代码与真实素材归档在维护者本地；公开 Wiki 只放合成/公开演示的压缩预览与 MP4。含真实照片的旅拍相册演示不发布到公开 Wiki，公开版本使用仓库示例 SVG 重制。
 
 ## 1. 动态背景与主题切换
 
@@ -35,6 +35,14 @@
 ![发布与回滚演示](https://raw.githubusercontent.com/wiki/PolarisYu/Northframe/assets/publish-demo.gif)
 
 [完整 MP4](https://raw.githubusercontent.com/wiki/PolarisYu/Northframe/assets/videos/publish-demo.mp4) · 26.5s · 1920×1080 · 1.14 MB
+
+## 5. Photo Journal 相册版面（示例图）
+
+使用仓库内置示例 SVG 重制的相册演示：12 张合成图片（9 横 3 竖）、堆叠翻阅、FLIP 平铺、网格滚动、灯箱缩放/拖动与返回堆叠。内容与图片均来自 `examples/content/public/posts/demo-photo-journal.md` 与 `apps/web/public/demo/travel-01..12.svg`，不含真实照片。
+
+![相册版面示例演示](https://raw.githubusercontent.com/wiki/PolarisYu/Northframe/assets/example-album-demo.gif)
+
+[完整 MP4](https://raw.githubusercontent.com/wiki/PolarisYu/Northframe/assets/videos/example-album-demo.mp4) · 23.4s · 1920×1080 · 2.93 MB
 
 ## 说明
 

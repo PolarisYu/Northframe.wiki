@@ -49,8 +49,16 @@
 - Photo Journal 的堆叠/平铺、FLIP 过渡、灯箱放大与拖动平移
 - 懒加载、主题切换与路由滚动由独立组件处理
 
+### Photo Journal 相册版面示例
+
+使用仓库内置的 12 张合成 SVG 示例（`apps/web/public/demo/travel-01..12.svg`，9 张横图 + 3 张竖图）演示相册版面：封面与标题 → 堆叠翻阅 → 平铺两列网格 → 灯箱放大与拖动平移 → 返回堆叠。所有画面均为合成示例，不含真实照片。
+
+![Photo Journal 相册版面示例演示](https://raw.githubusercontent.com/wiki/PolarisYu/Northframe/assets/example-album-demo.gif)
+
+[观看完整 MP4 演示](https://raw.githubusercontent.com/wiki/PolarisYu/Northframe/assets/videos/example-album-demo.mp4) · 时长 23.4s · 1920×1080
+
 ## 评论与留言板
 
 公开页面与 `/guestbook/` 使用同一套 SQLite 评论存储。提交默认进入待审核队列；后台审核通过后显示。支持回复、屏蔽词、蜜罐、提交时间与 IP HMAC 限流；正文以 React 转义纯文本呈现，不执行 HTML。
 
-> 真实旅拍相册演示包含真实照片，仅保存在维护者的内部归档中，不发布到公开 Wiki。
+> 真实旅拍相册演示包含真实照片，仅保存在维护者的内部归档中，不发布到公开 Wiki；此处展示的是使用示例图片重制的公开版本。
