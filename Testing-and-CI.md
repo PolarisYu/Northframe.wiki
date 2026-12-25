@@ -8,7 +8,7 @@ npm test
 npm run test:production-build
 ```
 
-发布准备基线（`v0.1.0`，2026-12-25；生产当前仍运行 `v0.1.0-beta.4`）：
+当前发布基线（`v0.1.0`，2026-12-25；生产与演示均运行 `v0.1.0`）：
 
 - 测试 **334/334** 通过：root 脚本 3、admin 48、service 145、web 97、content 17、editor 24。
 - 全工作区 TypeScript 类型检查通过。
