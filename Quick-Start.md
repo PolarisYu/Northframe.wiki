@@ -89,7 +89,7 @@ npm run test:production-build
 其他脚本：
 
 - `npm run test:artifacts`：检查已生成的公开构建产物（可配合设计预览模式）
-- `npm run verify:alpha`：类型检查 + 全部测试 + 生产构建 + 生产依赖审计（存在已知 KaTeX 嵌套依赖 low 级 advisory 记录，详见 `docs/BETA_RELEASE.md`）
+- `npm run verify:alpha`：类型检查 + 全部测试 + 生产构建 + 生产依赖审计（存在已知 KaTeX 嵌套依赖 low 级 advisory 记录，详见 `docs/RELEASE_NOTES.md`）
 - `npm run backup:offsite`：本地归档的异地同步脚本（不随公开仓库提供凭据）
 
 ## 设计预览

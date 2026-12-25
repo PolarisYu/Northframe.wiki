@@ -2,7 +2,7 @@
 
 Northframe 是一个**内容优先的个人博客发布系统**：Next.js 16 静态公开站 + 独立块感知 Northframe Editor 写作台 + Fastify/SQLite 服务，采用 MIT 开源协议。
 
-> 当前公开版本：**`v0.1.0-beta.4`**
+> 发布状态：首个正式版 **`v0.1.0`** 已在 `dev` 完成发布准备，待所有者最终确认打 tag、发布 GitHub Release 并切换生产/演示；生产当前仍运行 `v0.1.0-beta.4`。
 
 ## 它解决什么问题
 
@@ -39,6 +39,6 @@ Metro Technical、Editorial Serif、Swiss Research、Photo Journal、Project Log
 ## 相关文档
 
 - [README](https://github.com/PolarisYu/Northframe/blob/main/README.md) / [README (English)](https://github.com/PolarisYu/Northframe/blob/main/README_EN.md)
-- [Beta 发布说明](https://github.com/PolarisYu/Northframe/blob/main/docs/BETA_RELEASE.md)
+- [正式版发布说明](https://github.com/PolarisYu/Northframe/blob/main/docs/RELEASE_NOTES.md)
 - [安全策略](https://github.com/PolarisYu/Northframe/blob/main/SECURITY.md)
 - [Roadmap](https://github.com/PolarisYu/Northframe/blob/main/docs/ROADMAP.md)

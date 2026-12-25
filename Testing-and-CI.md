@@ -8,12 +8,12 @@ npm test
 npm run test:production-build
 ```
 
-当前基线（`v0.1.0-beta.4`，2026-12-25）：
+发布准备基线（`v0.1.0`，2026-12-25；生产当前仍运行 `v0.1.0-beta.4`）：
 
 - 测试 **333/333** 通过：root 脚本 3、admin 48、service 144、web 97、content 17、editor 24。
 - 全工作区 TypeScript 类型检查通过。
 - `npm run test:production-build` 通过：公开产物隔离扫描 **634 个文件**，无私有/草稿金丝雀泄漏、无 sourcemap，设计预览路由与资源已正确排除。
-- 生产依赖审计仍有已知的 KaTeX 嵌套依赖 low 级 advisory 记录（不阻断，详见 `docs/BETA_RELEASE.md` 与 `THIRD_PARTY_NOTICES.md`）。
+- 生产依赖审计仍有已知的 KaTeX 嵌套依赖 low 级 advisory 记录（不阻断，详见 `docs/RELEASE_NOTES.md` 与 `THIRD_PARTY_NOTICES.md`）。
 
 覆盖范围摘要：
 
