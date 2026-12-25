@@ -5,7 +5,7 @@
 ```text
 apps/
   web/                Next.js 16 静态公开站、五套文章版式、设计预览、工具/留言板/RSS/Sitemap
-  admin/              Vite + React 19 管理后台（统一文章/草稿编辑器、统计、媒体、设置、评论、发布、备份、审计、账号安全）
+  admin/              Vite + React 19 管理后台（统一文章/草稿编辑器、统计、版本信息、媒体、设置、评论、发布、备份、审计、账号安全）
   service/            Fastify 5 + 内置 node:sqlite 单体服务
 packages/
   content/            Zod 内容/站点设置 schema、Markdown/YAML 加载与校验

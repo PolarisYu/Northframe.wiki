@@ -96,6 +96,16 @@
 
 [观看完整 MP4 演示](https://raw.githubusercontent.com/wiki/PolarisYu/Northframe/assets/videos/stats-demo.mp4)
 
+## 版本信息页
+
+后台左侧导航的「版本信息」（`#/about`）展示当前系统与开源归属：
+
+- **版本摘要**：Northframe 应用版本、实时 `/api/v1/health` 服务端版本、当前线上 release ID、MIT 许可证。
+- **Northframe 核心与编辑器**：Northframe 主产品与独立 `@northframe/editor` 产品卡片（版本、许可、核心特性、源码/文档入口），以及 `@northframe/article-view`、`@northframe/ui`、`@northframe/content`、`@northframe/admin`、`@northframe/service`、`@northframe/web` 工作区包版本与角色。
+- **使用的开源项目**：React、Next.js、Fastify、Vite、TypeScript、Node.js、SQLite、Zod、YAML、KaTeX、Mermaid、Unified/Remark/Rehype、highlight.js/lowlight、sharp、Model Context Protocol SDK、Pixelarticons、OpenCode 文件图标与构建工具链，列出实际版本、许可证、用途与项目链接；全部 logo 为本地内联 SVG，不请求外部图片或脚本。
+- **设计参考与评审项目**：NextMe、Vditor、Cherry Markdown、CodeMirror 6、SilverBullet、Milkdown、Joplin、HedgeDoc、rehype-mermaid 的参考范围、当前状态与许可说明。
+- **许可与归属**：链接到仓库 `THIRD_PARTY_NOTICES.md`、源码仓库与 Wiki。
+
 ## 评论审核与站点设置
 
 - **评论审核**：待审核/已通过/已拒绝/全部队列，按页面筛选、全选当前列表、批量通过/拒绝/删除、回复关系与屏蔽词列表；所有公开提交先进入待审核。
