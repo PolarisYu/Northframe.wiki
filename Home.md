@@ -2,7 +2,7 @@
 
 Northframe 是一个**内容优先的个人博客发布系统**：Next.js 16 静态公开站 + 独立块感知 Northframe Editor 写作台 + Fastify/SQLite 服务，采用 MIT 开源协议。
 
-> 发布状态：首个正式版 **`v0.1.0`** 已于 2026-12-25 发布（`main`、annotated tag、GitHub Release），生产与演示站均已切换至 `v0.1.0`。
+> 发布状态：正式版 **`v0.1.1`** 已于 2026-12-25 发布（`main`、annotated tag、GitHub Release），包含移动端顶栏触摸导航修复；生产与演示站均已切换至 `v0.1.1`。
 
 ## 它解决什么问题
 
