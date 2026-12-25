@@ -93,5 +93,5 @@
 
 - 全站 canonical、Open Graph / Twitter 卡片、默认 1200×630 分享图（SVG 自动回退）、JSON-LD（WebSite / Person / BlogPosting / BreadcrumbList）、favicon 与私有页 `noindex`。
 - 静态导出保持内容优先，页面级动画与重组件按需客户端加载；`prefers-reduced-motion` 被尊重。
-- 文章页支持阅读列、目录锚点、代码块折叠、图集灯箱、评论与统计计数；导航滚动隐藏/显示与回到顶部由独立客户端组件处理。
+- 文章页支持阅读列、目录锚点、代码块折叠、图集灯箱、评论与统计计数；导航滚动隐藏/显示与回到顶部由独立客户端组件处理，仅键盘焦点会保持顶栏展开，触摸导航残留焦点不会阻止下拉收起。
 - 公开站不包含任何第三方统计脚本；`analytics` 仅保留受限的 `snippetId` 预留字段。
